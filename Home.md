@@ -1,7 +1,6 @@
 Welcome to the DataTables wiki!
 
-datatable has a bug 
-    and if I set padding for column headers, when loading data dynamically  
-    it will shuffle column width
 
-but I don't see issues here to report, like https://github.com/laravel/framework/issues
+we don't have `issues` here to report
+
+please report bugs here https://datatables.net/forums/discussion/54656/set-padding-for-column-headers/p1?new=1
